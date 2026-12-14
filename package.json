@@ -1,0 +1,10 @@
+{
+  "name": "warung-madura-kasir",
+  "version": "1.0.0",
+  "description": "Aplikasi kasir dan laporan keuangan Warung Madura (HTML, CSS, JavaScript murni)",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "start": "npx --yes serve ."
+  }
+}

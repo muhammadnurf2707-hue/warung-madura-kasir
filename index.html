@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WARUNG MADURA POS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Diisi otomatis oleh js/struk.js saat mencetak struk -->
+  <style id="ukuranCetak"></style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="modal"></div>
+  <div id="toast"></div>
+  <div id="cetak"></div>
+
+  <!-- Urutan pemuatan penting: data -> struk -> ekspor -> tampilan -> app -->
+  <script src="js/data.js"></script>
+  <script src="js/struk.js"></script>
+  <script src="js/ekspor.js"></script>
+  <script src="js/tampilan.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
